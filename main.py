@@ -4,10 +4,10 @@ ENTRY = "Three companies I invented:\n1. Hook or Sink. Ten opening hooks for one
 
 
 def main():
-    output_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
+    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
     assert 1 <= len(ENTRY) <= 1000 and ENTRY.strip()
-    with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as f:
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(ENTRY)
 
 
